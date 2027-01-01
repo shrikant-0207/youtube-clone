@@ -2,6 +2,31 @@
 
 A full-stack YouTube clone built with **Next.js 15**, **React 19**, **Tailwind CSS v4**, **Express 5**, **MongoDB (Mongoose)**, **Firebase Authentication + Admin SDK**, and **Cloudinary** cloud video & thumbnail storage.
 
+## Screenshots
+
+### Home Feed
+![Home Page](screenshots/01-home.jpg)
+
+### Watch Page & Video Player
+![Watch Page](screenshots/02-watch-player.jpg)
+
+### Actions & Comments
+![Comments and Actions](screenshots/03-comments-and-actions.jpg)
+
+### Explore Page — Light & Dark Mode
+| Light Mode | Dark Mode |
+|---|---|
+| ![Explore Light](screenshots/04-explore-light.jpg) | ![Explore Dark](screenshots/05-explore-dark.jpg) |
+
+### Playlist Queue (`Play all` & `Up next in playlist`)
+![Playlist Watch Queue](screenshots/06-watch-playlist-queue.png)
+
+### Channel Page
+![Channel Page](screenshots/07-channel-page.png)
+
+### Mobile Responsive View
+<img src="screenshots/08-mobile-view.png" alt="Mobile View" width="320" />
+
 ## Features
 
 - **Home & Discovery**: Category filter tabs with scroll arrows, responsive video grid, hover-to-play previews, duration badges, skeleton loaders, and **Load more** pagination.
